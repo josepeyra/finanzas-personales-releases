@@ -1,12 +1,12 @@
 {
-  "version": "1.5.0",
-  "notes": "Tus datos pasan a la nube (Neon) y los comparte la web para el movil. Necesita reinstalar.",
+  "version": "1.5.1",
+  "notes": "Mucho mas rapida: Inicio, Patrimonio e Inversiones salen al momento.",
   "min_runtime": "1.5.0",
   "code": {
-    "url": "https://github.com/josepeyra/finanzas-personales-releases/releases/download/v1.5.0/finanzas-personales-1.5.0-code.zip",
-    "sha256": "7688c2aee2d74af2256b954b3d752e3cf963eb8fc7286ec9526faa89ca60b8ab"
+    "url": "https://github.com/josepeyra/finanzas-personales-releases/releases/download/v1.5.1/finanzas-personales-1.5.1-code.zip",
+    "sha256": "9d43d5f795546e5795fc9525d465843efd990c9ea13101b0434220794cf6ddc0"
   },
   "installers": {
-    "windows": "https://github.com/josepeyra/finanzas-personales-releases/releases/tag/v1.5.0"
+    "windows": "https://github.com/josepeyra/finanzas-personales-releases/releases/tag/v1.5.1"
   }
 }
